@@ -131,7 +131,7 @@ actions:
 　・Create and link your project to a Postgres database.
 　・Seed the database with initial data.
 
-7.9.1 Create a GitHub repository
+7.9.1 Create a empty GitHub repository
   https://github.com/rc2jun4411/nextjs-dashboard
 
 7.9.2 Vercel, Connect and deploy your project
